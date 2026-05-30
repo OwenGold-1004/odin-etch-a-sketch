@@ -1,0 +1,42 @@
+#ui-container {
+    display: flex;
+    gap: 48px;
+    margin-right: 48px;
+}
+
+#grid-container {
+    height: 960px;
+    width: 960px;
+    display: flex;
+    flex-direction: column;
+}
+
+#button-container {
+    flex: 1;
+    display: flex;
+    
+    button {
+        align-self: center;
+        font-size: 18px;
+        height: 48px;
+        border-radius: 5px;
+    }
+}
+
+.grid-row {
+    flex: 1;
+    display: flex;
+}
+
+.grid-square {
+    flex: 1;
+    border-style: solid;
+    border-width: 1px;
+    display: flex;
+}
+
+.grey-overlay {
+    background-color: gray;
+    opacity: .4;
+    flex: 1;
+}
